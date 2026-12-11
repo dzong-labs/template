@@ -39,6 +39,15 @@ git config core.hooksPath .githooks
 
 The prepare-commit-msg hook signs off each commit. The pre-push hook needs `cargo-llvm-cov`, `cargo-audit` and `cargo-deny`.
 
+CI runs on Linux. `scripts/linux.sh` runs a cargo command, such as clippy, the tests or `cargo mutants`, in a Linux container with Podman. Install cargo-mutants into the container's tools volume once, then run it:
+
+```sh
+scripts/linux.sh install --locked --root /tools cargo-mutants@27.1.0
+scripts/linux.sh mutants --workspace
+```
+
+As in CI on a pull request, `mutants` tests only the lines changed since the branch left `origin/main`, committed or not. The build stays in the container and is discarded with it; named volumes keep the toolchain, the cargo registry and the installed tools.
+
 ## Tests
 
 Tests come with the change, written first where you can. New behaviour gets tests of that behaviour, and a bug fix gets a test that fails without the fix. A pull request that adds functionality without tests won't merge.
