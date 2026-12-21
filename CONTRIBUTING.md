@@ -16,7 +16,7 @@ A security flaw goes through [SECURITY.md](SECURITY.md) instead, never a public 
 
 For anything larger than a small fix, open an issue first so we can agree on the design before you write the code.
 
-Then send a pull request against `main`. Each pull request is squashed into one commit, so its title becomes the commit message. Write it in the imperative and say what changes, as the existing history does: "Describe the project in the README". Pull requests merge through a merge queue, which runs the required checks again on the pull request combined with `main` and anything queued ahead of it, so you never need to bring a branch up to date by hand.
+Then send a pull request against `main`. Each pull request is squashed into one commit, so its title becomes the commit message. Write it in the imperative and say what changes, as the existing history does: "Describe the project in the README".
 
 ## What a pull request needs
 
