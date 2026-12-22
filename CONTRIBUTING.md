@@ -41,7 +41,7 @@ Tests come with the change, written first where you can. New behaviour gets test
 
 ## Code and docs
 
-- A change a user can see updates the [README](README.md). Its pull request title becomes its line in the release notes on [GitHub Releases](https://github.com/dzong-labs/{{repo}}/releases), so write the title for a user.
+- A change a user can see updates the [README](README.md). Its pull request title becomes its line in the release notes on [GitHub Releases](https://github.com/dzong-labs/{{repo}}/releases), so write the title for a user. [CHANGELOG.md](CHANGELOG.md) holds the notes for 0.1.0 only.
 - A new dependency, including a GitHub Action, needs a reason in the pull request. Prefer well-maintained ones with few dependencies of their own. Pin each action to a full commit SHA.
 - Never commit a key, a token, a password or other secret, even a test one.
 - Cryptography goes through established, published libraries. Don't implement a primitive.
